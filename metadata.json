@@ -1,0 +1,6 @@
+{
+  "name": "AtlasWMS — Warehouse Management System",
+  "description": "Industrial warehouse management dashboard for storage locations, pallet inventory, occupancy tracking, and shuttle fleet monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

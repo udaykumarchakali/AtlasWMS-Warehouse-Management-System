@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+backend/venv/
+.env
+.env.*
+!.env.example
+
+# Django
+*.log
+db.sqlite3
+backend/db.sqlite3
+media/
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+credentials.json
+token.json
+client_secret*.json
+
+# Playwright
+playwright-report/
+test-results/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+backend/*.json
